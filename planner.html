@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>365-Day Evergreen Social Planner | CACTS Pune</title>
+  <meta
+    content="Repeatable 365-day social content & light visual card planner for CACTS (Centre of Advanced Computer Training and Studies) Pune."
+    name="description" />
+  <meta content="noindex, nofollow" name="robots" />
+
+  <link href="css/social-share.css" rel="stylesheet" />
+  <link href="css/planner.css" rel="stylesheet" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="manifest" href="webmcp.json" />
+  <script src="js/social-share-engine.js" defer></script>
+  <script src="js/planner-engine.js" defer></script>
+</head>
+
+<body class="planner-light-body">
+  <!-- Clean Top Bar -->
+  <header class="planner-topbar">
+    <div class="planner-topbar-inner">
+      <a href="index.html" class="planner-brand">
+        <img src="images/cacts-logo.png" alt="CACTS Pune" class="planner-brand-logo" />
+        <div>
+          <span class="planner-brand-title">CACTS 365-Day Planner</span>
+          <span class="planner-brand-sub">Annual Evergreen Schedule • Repeats Every Year by Date</span>
+        </div>
+      </a>
+      <div class="planner-topbar-links">
+        <span class="planner-coverage-pill" id="syndicatedCoverageText">0 / 0 (0%)</span>
+        <a href="index.html" class="planner-btn">Main Site</a>
+        <a href="verify.html" class="planner-btn">Verify</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="planner-dashboard-container">
+    <!-- Selected Date / Today Spotlight Panel -->
+    <section class="planner-spotlight-card" id="selectedDaySpotlight">
+      <div class="planner-spotlight-header">
+        <div class="planner-spotlight-title-block">
+          <div class="planner-spotlight-kicker-row">
+            <span class="planner-repeat-badge" id="spotlightDayMeta">Day — / 365 • Repeats Yearly</span>
+            <span class="planner-pillar-badge" id="spotlightPillarBadge">Loading...</span>
+            <span class="planner-angle-badge" id="spotlightAngleBadge">—</span>
+          </div>
+          <h1 class="planner-spotlight-heading" id="spotlightDateTitle">Selected Day Post</h1>
+          <div class="planner-spotlight-target">
+            <span>Attached Page:</span>
+            <a href="#" target="_blank" id="spotlightTargetLink" class="planner-target-link">Loading page...</a>
+          </div>
+        </div>
+
+        <div class="planner-date-controls">
+          <label for="plannerDateInput" class="planner-date-label">Pick Date (Repeats Yearly)</label>
+          <div class="planner-date-input-row">
+            <input type="date" id="plannerDateInput" class="planner-date-picker" aria-label="Pick Calendar Date" />
+            <button type="button" id="jumpToTodayBtn" class="planner-btn planner-btn-accent">Today</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="planner-spotlight-grid">
+        <div class="planner-spotlight-visual-col">
+          <div class="planner-spotlight-img-wrap">
+            <img id="spotlightCardPreview" class="planner-spotlight-img" alt="Pre-attached Social Card Graphic" />
+          </div>
+          <div class="planner-spotlight-visual-meta">
+            <span class="planner-visual-chip" id="spotlightVisualMeta">Rendering card...</span>
+            <div class="planner-spotlight-img-actions">
+              <button type="button" class="planner-btn" id="spotlightDownloadBtn">Download PNG</button>
+              <button type="button" class="planner-btn planner-btn-primary" id="spotlightOpenStudioBtn">Open Multi-Platform Studio</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="planner-spotlight-copy-col">
+          <div class="planner-copy-header">
+            <span class="planner-copy-label">Pre-Attached Post Copy (Distinct from Card Graphic)</span>
+            <span class="planner-char-badge" id="spotlightCharBadge">0 / 280</span>
+          </div>
+          <textarea id="spotlightPostText" class="planner-spotlight-textarea" rows="8" spellcheck="true"></textarea>
+          <div class="planner-spotlight-card-summary" id="spotlightCardSummary">
+            <strong>Visual Card Headline:</strong> <span id="spotlightVisualHeadline">—</span>
+          </div>
+          <div class="planner-spotlight-copy-actions">
+            <button type="button" class="planner-btn planner-btn-primary" id="spotlightCopyFullBtn">Copy Full Post</button>
+            <button type="button" class="planner-btn" id="spotlightCopyNoTagsBtn">Copy Without Tags</button>
+            <button type="button" class="planner-btn" id="spotlightMarkSharedBtn">Mark Shared</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View Mode Switcher, Search & Exports -->
+    <section class="planner-header-card planner-workspace-bar">
+      <div class="planner-header-top">
+        <div class="planner-mode-tabs" role="tablist">
+          <button type="button" class="planner-mode-tab active" data-mode="calendar" id="modeCalendarBtn">
+            365-Day Evergreen Calendar
+          </button>
+          <button type="button" class="planner-mode-tab" data-mode="library" id="modeLibraryBtn">
+            Recommended Library
+          </button>
+        </div>
+        <div class="planner-stats-row">
+          <span class="planner-stats-badge">Calendar: <strong id="totalCalendarCount">366</strong> Days</span>
+          <span class="planner-stats-badge">Pages: <strong id="totalIndexedCount">0</strong></span>
+          <span class="planner-stats-badge planner-stats-muted" id="searchResultCount">Showing 31 days</span>
+        </div>
+      </div>
+
+      <div class="planner-progress-bar-container">
+        <div class="planner-progress-bar-fill" id="syndicatedProgressBar"></div>
+      </div>
+
+      <div class="planner-controls-row">
+        <div class="planner-search-box">
+          <input type="text" id="plannerSearchInput" class="planner-search-input"
+            placeholder="Search any of the 365 days or 246 pages by stack, question, date, or URL (press '/')..." />
+        </div>
+        <div class="planner-action-btns">
+          <button class="planner-btn" id="exportAnnualCsvBtn">Export 365-Day CSV</button>
+          <button class="planner-btn" id="exportAnnualJsonBtn">Export 365-Day JSON</button>
+          <button class="planner-btn" id="exportHistoryBtn">Shared History</button>
+        </div>
+      </div>
+
+      <!-- 12-Month Calendar Navigation (Calendar Mode) -->
+      <div id="calendarControlsPanel">
+        <div class="planner-month-tabs" id="calendarMonthTabs">
+          <button type="button" class="planner-month-tab" data-month="1">Jan</button>
+          <button type="button" class="planner-month-tab" data-month="2">Feb</button>
+          <button type="button" class="planner-month-tab" data-month="3">Mar</button>
+          <button type="button" class="planner-month-tab" data-month="4">Apr</button>
+          <button type="button" class="planner-month-tab" data-month="5">May</button>
+          <button type="button" class="planner-month-tab" data-month="6">Jun</button>
+          <button type="button" class="planner-month-tab" data-month="7">Jul</button>
+          <button type="button" class="planner-month-tab" data-month="8">Aug</button>
+          <button type="button" class="planner-month-tab" data-month="9">Sep</button>
+          <button type="button" class="planner-month-tab" data-month="10">Oct</button>
+          <button type="button" class="planner-month-tab" data-month="11">Nov</button>
+          <button type="button" class="planner-month-tab" data-month="12">Dec</button>
+        </div>
+      </div>
+
+      <!-- Library Filters (Library Mode Only) -->
+      <div id="libraryControlsPanel" style="display: none;">
+        <div class="planner-filter-pills">
+          <button class="planner-filter-pill active" data-filter="ALL">All Recommended</button>
+          <button class="planner-filter-pill" data-filter="UNSHARED">Unshared</button>
+          <button class="planner-filter-pill" data-filter="COURSE">Courses</button>
+          <button class="planner-filter-pill" data-filter="TOOL">Tools</button>
+          <button class="planner-filter-pill" data-filter="REPORT">Salary Report</button>
+          <button class="planner-filter-pill" data-filter="GUIDE">Guides</button>
+          <button class="planner-filter-pill" data-filter="REVIEW">Reviews</button>
+          <button class="planner-filter-pill" data-filter="CREDENTIAL">Verification</button>
+        </div>
+
+        <div class="planner-schedule-days">
+          <button class="planner-schedule-day-card" data-day="MONDAY" type="button">
+            <span class="planner-day-name">Mon</span>
+            <span class="planner-day-topic">Core &amp; Verify</span>
+          </button>
+          <button class="planner-schedule-day-card" data-day="TUESDAY" type="button">
+            <span class="planner-day-name">Tue</span>
+            <span class="planner-day-topic">Fees &amp; Courses</span>
+          </button>
+          <button class="planner-schedule-day-card" data-day="WEDNESDAY" type="button">
+            <span class="planner-day-name">Wed</span>
+            <span class="planner-day-topic">Syllabus &amp; Stacks</span>
+          </button>
+          <button class="planner-schedule-day-card" data-day="THURSDAY" type="button">
+            <span class="planner-day-name">Thu</span>
+            <span class="planner-day-topic">Beginner &amp; Tools</span>
+          </button>
+          <button class="planner-schedule-day-card" data-day="FRIDAY" type="button">
+            <span class="planner-day-name">Fri</span>
+            <span class="planner-day-topic">Field Guides</span>
+          </button>
+          <button class="planner-schedule-day-card" data-day="SATURDAY" type="button">
+            <span class="planner-day-name">Sat</span>
+            <span class="planner-day-topic">Alumni Reviews</span>
+          </button>
+          <button class="planner-schedule-day-card" data-day="SUNDAY" type="button">
+            <span class="planner-day-name">Sun</span>
+            <span class="planner-day-topic">Roadmaps &amp; Pay</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 1: 365-Day Calendar Grid -->
+    <section id="calendarViewSection">
+      <div class="planner-section-header">
+        <h2 class="planner-section-title" id="calendarMonthHeading">December Schedule (Repeatable Yearly)</h2>
+        <span class="planner-section-hint" id="calendarMonthHint">Click any date to load its pre-attached post and visual card above</span>
+      </div>
+      <div class="planner-cards-grid" id="calendarMonthGrid">
+        <div class="planner-empty-msg">Loading 365-day evergreen calendar...</div>
+      </div>
+    </section>
+
+    <!-- View 2: Full Page Library Grid -->
+    <section id="libraryViewSection" style="display: none;">
+      <div class="planner-section-header" id="urgentSectionHeader">
+        <h2 class="planner-section-title">Recommended Important</h2>
+        <span class="planner-section-hint">Flagship tracks, projects, salary tools, showcase &amp; credentials</span>
+      </div>
+      <div class="planner-cards-grid" id="urgentCardsGrid">
+        <div class="planner-empty-msg">Loading content index...</div>
+      </div>
+
+      <div class="planner-section-header" id="evergreenSectionHeader">
+        <h2 class="planner-section-title">Deep-Dive Guides &amp; Subpages</h2>
+        <span class="planner-section-hint">Syllabi, stack comparisons, interview Q&amp;As &amp; roadmaps</span>
+      </div>
+      <div class="planner-cards-grid" id="evergreenCardsGrid">
+        <div class="planner-empty-msg">Loading evergreen library...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="planner-footer">
+    <p>CACTS Pune — 365-Day Repeatable Social Content &amp; Editorial Card Studio</p>
+  </footer>
+</body>
+
+</html>

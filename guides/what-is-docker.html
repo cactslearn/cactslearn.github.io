@@ -1,0 +1,845 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>What is Docker? | Containerization Explained | CACTS Pune</title>
+  <meta
+    content="Learn what Docker is, how containerization works, and how it solves the 'it works on my machine' deployment problem in DevOps engineering."
+    name="description" />
+  <meta content="index, follow" name="robots" />
+  <link href="https://cactslearn.github.io/guides/what-is-docker.html" rel="canonical" />
+  <!-- CSS Links -->
+  <link href="../css/style.css" rel="stylesheet" />
+  <link href="../css/course-details.css" rel="stylesheet" />
+  <!-- Structured JSON-LD Schema Markup -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "What is Docker? | Containerization Explained | CACTS Pune",
+        "description": "Learn what Docker is, how containerization works, and how it solves the 'it works on my machine' deployment problem in DevOps engineering.",
+        "author": {
+          "@type": "Person",
+          "name": "Hambirrao P",
+          "url": "https://cactslearn.github.io/about.html#hambirrao",
+          "sameAs": ["https://www.linkedin.com/in/hambirrao/"]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CACTS - Centre of Advanced Computer Training and Studies",
+          "alternateName": [
+            "CACTS",
+            "CACTS Institute",
+            "CACTS Software Training",
+            "CACTS Pune",
+            "CACTS Learning",
+            "CACTS IT Academy",
+            "Centre of Advanced Computer Training and Studies"
+          ],
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cactslearn.github.io/images/cacts-logo.png"
+          }
+        },
+        "mainEntityOfPage": "https://cactslearn.github.io/guides/what-is-docker.html"
+      }
+    </script>
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When does the next 1-to-1 training intake start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Intakes start twice monthly on the 1st and 15th. The next upcoming 1-to-1 intake starts on December 15, 2026 (with secondary intake on January 1, 2027)."
+      }
+    },
+          {
+            "@type": "Question",
+            "name": "Why is Docker important for DevOps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Docker ensures that applications behave identically in local development, QA testing, and production cloud servers, eliminating configuration discrepancies and deployment bugs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Docker Compose?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Docker Compose is a tool for defining and running multi-container Docker applications. It uses a YAML file to configure application services, networks, and volumes with a single command."
+            }
+          }
+        ]
+      }
+    </script>
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cactslearn.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Career Guides",
+            "item": "https://cactslearn.github.io/guides/technology-career-guides.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "What is Docker?",
+            "item": "https://cactslearn.github.io/guides/what-is-docker.html"
+          }
+        ]
+      }
+    </script>
+  <meta
+    content="Learn what Docker is, how containerization works, and how it solves the 'it works on my machine' deployment problem in DevOps engineering."
+    property="og:description" />
+  <meta
+    content="Learn what Docker is, how containerization works, and how it solves the 'it works on my machine' deployment problem in DevOps engineering."
+    name="twitter:description" />
+  <!-- Open Graph (OG) & Twitter Card Social Tags -->
+  <meta content="What is Docker? | Containerization Explained | CACTS Pune" property="og:title" />
+  <meta content="Learn what Docker is, how containerization works, and how it solves the" property="og:description" />
+  <meta content="website" property="og:type" />
+  <meta content="https://cactslearn.github.io/guides/what-is-docker.html" property="og:url" />
+  <meta content="https://cactslearn.github.io/images/cacts-og-banner.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="What is Docker? | Containerization Explained | CACTS Pune" name="twitter:title" />
+  <meta content="Learn what Docker is, how containerization works, and how it solves the" name="twitter:description" />
+  <meta content="https://cactslearn.github.io/images/cacts-og-banner.jpg" name="twitter:image" />
+  <!-- RSS 2.0 Auto-Discovery Links -->
+  <link rel="alternate" type="application/rss+xml" title="CACTS Master Updates" href="https://cactslearn.github.io/feeds/rss-main.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Tech Jobs &amp; Internships" href="https://cactslearn.github.io/feeds/rss-jobs.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Tech Career Guides" href="https://cactslearn.github.io/feeds/rss-guides.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Engineering Courses" href="https://cactslearn.github.io/feeds/rss-courses.xml" />
+</head>
+
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="../index.html">
+          <span>CACTS</span>
+        </a>
+      </div>
+      <button aria-label="Toggle navigation menu" class="mobile-menu-btn">
+        <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+          stroke-width="2" class="va-middle" viewbox="0 0 24 24" width="24">
+          <line x1="3" x2="21" y1="12" y2="12"></line>
+          <line x1="3" x2="21" y1="6" y2="6"></line>
+          <line x1="3" x2="21" y1="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav aria-label="Main Navigation" class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../showcase/internship-on-live-projects.html">Live Internship</a>
+        <a href="../courses/index.html">1-to-1 Model</a>
+        <a href="../tools/free-career-guidance.html">Free Career Guidance</a>
+        <a href="../reviews.html">Reviews</a>
+        <a href="../faqs.html">FAQs</a>
+        <button aria-label="Toggle Theme" class="theme-toggle-btn" id="theme-toggle">
+          <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" class="sun-icon d-block">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" x2="12" y1="1" y2="3"></line>
+            <line x1="12" x2="12" y1="21" y2="23"></line>
+            <line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+            <line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+            <line x1="1" x2="3" y1="12" y2="12"></line>
+            <line x1="21" x2="23" y1="12" y2="12"></line>
+            <line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+            <line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+          </svg>
+          <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" class="moon-icon d-none">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="https://wa.me/919665566357?text=Hi%20CACTS%2C%20I%27m%20interested%20in%20booking%20a%20free%201-to-1%20demo%20session." target="_blank" class="btn btn-accent badge-dark-text">Book Demo</a>
+      </nav>
+    </div>
+  </header>
+  <!-- Main Content -->
+  <main class="pt-32">
+    <section class="tech-section">
+      <!-- Breadcrumbs -->
+      <nav aria-label="Breadcrumb" class="u-09d055">
+        <a href="../index.html" class="text-accent">Home</a> &gt;
+        <a href="technology-career-guides.html" class="text-accent">Career Guides</a>
+        &gt; <span class="text-primary">What is Docker?</span>
+      </nav>
+      <div class="course-layout">
+        <!-- Left Column: Article Body -->
+        <div>
+          <h1 class="u-c33b3a">
+            What is Docker?
+          </h1>
+          <p class="u-12790c">
+            An Introduction to Containerization, Dockerfiles, and Application
+            Portability
+          </p>
+          <!-- E-E-A-T Author & Freshness block -->
+          <div class="u-13cb80">
+            <span class="u-fce82f">
+              <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="icon-accent" viewbox="0 0 24 24" width="16">
+                <rect height="14" rx="2" ry="2" width="20" x="2" y="3"></rect>
+                <line x1="2" x2="22" y1="20" y2="20"></line>
+                <line x1="12" x2="12" y1="17" y2="20"></line>
+              </svg>
+              <b>Fact-Checked &amp; Reviewed by:</b>
+              <a href="../about.html#hambirrao" class="u-85a54b">Hambirrao P</a>
+            </span>
+            <span class="footer-link-divider">|</span>
+            <span class="u-fce82f">
+              <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="icon-accent" viewbox="0 0 24 24" width="16">
+                <rect height="18" rx="2" ry="2" width="18" x="3" y="4"></rect>
+                <line x1="16" x2="16" y1="2" y2="6"></line>
+                <line x1="8" x2="8" y1="2" y2="6"></line>
+                <line x1="3" x2="21" y1="10" y2="10"></line>
+              </svg>
+              <b>Updated:</b> June 2026
+            </span>
+            <span class="footer-link-divider">|</span>
+            <span class="u-a115ed">
+              <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2.5" class="u-1777bf" viewbox="0 0 24 24" width="14">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Verified Technical Expert</span>
+            </span>
+          </div>
+          <!-- Key Takeaways Callout -->
+          <div class="u-9f0a4e">
+            <h3 class="u-a6b98b">
+              <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="u-d7eca1" viewbox="0 0 24 24" width="20">
+                <path
+                  d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A5 5 0 0 0 8 8c0 1 .5 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5">
+                </path>
+                <line x1="9" x2="15" y1="18" y2="18"></line>
+                <line x1="10" x2="14" y1="22" y2="22"></line>
+              </svg>Key Takeaways
+            </h3>
+            <ul class="u-55885a">
+              <li>
+                Containers package code, libraries, and runtime dependencies
+                together for consistency.
+              </li>
+              <li>
+                Saves system resources by sharing the host OS kernel instead
+                of using heavy virtual machines.
+              </li>
+              <li>
+                Enables microservices deployment across development, staging,
+                and production environments.
+              </li>
+            </ul>
+          </div>
+          <!-- Content Sections -->
+          <div class="article-content u-b1444b">
+            <div class="u-6b71a2">
+              <h2 class="u-b7c1d5">
+                Introduction to Docker
+              </h2>
+              <p class="u-76a050">
+                Docker is a software platform designed to make it easier to
+                create, deploy, and run applications by using containers.
+                Containers allow a developer to package up an application with
+                all of the parts it needs, such as libraries and other
+                dependencies, and deploy it as one package, ensuring it runs
+                on any other Linux machine.
+              </p>
+            </div>
+            <div class="u-6b71a2">
+              <h2 class="u-b7c1d5">
+                Containers vs. Virtual Machines
+              </h2>
+              <p class="u-76a050">
+                Traditional virtual machines (VMs) run a complete copy of an
+                operating system, including hypervisors and virtual hardware,
+                consuming gigabytes of RAM. Docker containers share the host
+                machine's OS kernel, isolating only the application processes.
+                This makes containers incredibly lightweight, fast to start
+                (milliseconds vs minutes), and highly resource-efficient.
+              </p>
+            </div>
+            <div class="u-6b71a2">
+              <h2 class="u-b7c1d5">
+                The Role of Dockerfiles and Images
+              </h2>
+              <p class="u-76a050">
+                To containerize an application, developers write a simple
+                configuration file called a Dockerfile. This file defines the
+                base environment, required libraries, and run commands.
+                Running 'docker build' compiles the Dockerfile into a static
+                'Image', which can then be instantly executed as a running
+                'Container' on any cloud platform.
+              </p>
+            </div>
+            <div class="code-snippet-container">
+              <h3 class="code-snippet-title">
+                Production Node.js Dockerfile Setup
+              </h3>
+              <pre><code class="language-dockerfile"># Use a lightweight official parent container
+FROM node:18-alpine
+
+# Configure working directory
+WORKDIR /usr/src/app
+
+# Pre-install dependencies to leverage cached layers
+COPY package*.json ./
+RUN npm ci --only=production
+
+# Copy application files
+COPY . .
+
+# Expose microservice port and define entry point
+EXPOSE 3000
+CMD [ "node", "index.js" ]</code></pre>
+            </div>
+            <div class="official-doc-container">
+              <div>
+                <h4 class="official-doc-title">Official Documentation</h4>
+                <p class="official-doc-desc">
+                  Access official code repositories and developer
+                  documentation.
+                </p>
+              </div>
+              <a class="btn btn-secondary official-doc-link" href="https://docs.docker.com/get-started/"
+                rel="nofollow noopener noreferrer" target="_blank">
+                Official Docker Documentation ↗
+              </a>
+            </div>
+            <div class="related-guides-container">
+              <h4 class="related-guides-title">Related Practical Guides</h4>
+              <ul class="related-guides-list">
+                <li class="u-d5e746">
+                  Learn when to stick with single-host Docker containers and
+                  when to switch to Kubernetes container orchestrators.
+                </li>
+                <li class="u-d5e746">
+                  Explore how containerization skills act as a foundational
+                  milestone in our structured DevOps learning plan.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <!-- FAQ Accordions -->
+          <div class="mt-16">
+            <h2 class="heading-mb-6">
+              Frequently Asked Questions
+            </h2>
+            <div class="course-faqs-accordion">
+              <div class="curriculum-module">
+                <div class="module-header faq-header">
+                  <h4>When does the next 1-to-1 training intake start?</h4>
+                  <span class="accordion-icon">+</span>
+                </div>
+                <div class="faq-content module-content">
+                  <div class="module-content-inner">
+                    <p class="text-muted-sm faq-intake-answer">
+                      Intakes start twice monthly on the 1st and 15th. The next upcoming 1-to-1 intake starts on December 15, 2026 (with secondary intake on January 1, 2027).</p>
+                  </div>
+                </div>
+              </div>
+              <div class="curriculum-module">
+                <div class="module-header faq-header">
+                  <h4>Why is Docker important for DevOps?</h4>
+                  <span class="accordion-icon">+</span>
+                </div>
+                <div class="faq-content module-content">
+                  <div class="module-content-inner">
+                    <p class="text-muted-sm">
+                      Docker ensures that applications behave identically in
+                      local development, QA testing, and production cloud
+                      servers, eliminating configuration discrepancies and
+                      deployment bugs.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="curriculum-module">
+                <div class="module-header faq-header">
+                  <h4>What is Docker Compose?</h4>
+                  <span class="accordion-icon">+</span>
+                </div>
+                <div class="faq-content module-content">
+                  <div class="module-content-inner">
+                    <p class="text-muted-sm">
+                      Docker Compose is a tool for defining and running
+                      multi-container Docker applications. It uses a YAML file
+                      to configure application services, networks, and volumes
+                      with a single command.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Right Column: Sticky Conversion Sidebar -->
+        <aside class="pricing-sidebar-card">
+          <h3 class="u-2f1f6f">
+            Master DevOps Training 1-to-1
+          </h3>
+          <p class="u-cfb76e">
+            Go beyond reading tutorials. Write code live with a
+            developer-mentor, coordinate branch merges on company
+            repositories, and complete an active internship.
+          </p>
+          <div class="u-3cebea">
+            <ul class="u-aa4636">
+              <li class="checklist-item">
+                <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2.5" class="icon-success" viewbox="0 0 24 24" width="14">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Strictly 1-to-1 Virtual Coaching
+              </li>
+              <li class="checklist-item">
+                <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2.5" class="icon-success" viewbox="0 0 24 24" width="14">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Real Git Commits &amp; Code Reviews
+              </li>
+              <li class="checklist-item">
+                <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2.5" class="icon-success" viewbox="0 0 24 24" width="14">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Live Project Internship
+              </li>
+              <li class="checklist-item">
+                <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2.5" class="icon-success" viewbox="0 0 24 24" width="14">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Flexible Timings
+              </li>
+            </ul>
+          </div>
+          <div class="btn-col">
+            <a href="../courses/devops/" class="btn btn-primary u-23d06c">
+              Explore Course Details &gt;
+            </a>
+            <a
+              href="https://wa.me/919665566357?text=Hi%20CACTS,%20I'm%20reading%20your%20guide%20on%20What%20is%20Docker%3F%20and%20want%20to%20ask%20about%20the%201-to-1%20DevOps%20Training%20training." target="_blank" class="btn btn-secondary u-d5e0c5">
+              WhatsApp Consultation
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <!-- Explore Our Career Roles, Roadmaps, & Industry Use Cases Directory Block -->
+    <section class="container u-4a7791">
+      <div class="u-7e7187">
+        <h2 class="u-85f8cf">
+          Explore Our Career Roles, Roadmaps, &amp; Industry Use Cases
+        </h2>
+        <div class="u-0bd87a">
+          <!-- Career Profiles Column (15 Tracks Covered) -->
+          <div class="u-bdd974">
+            <h3 class="u-4b6a0e">
+              <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="u-0ac6d0" viewbox="0 0 24 24" width="20">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              Career Profiles
+            </h3>
+            <ul class="u-ab5f34">
+              <li>
+                <a href="../courses/java-fullstack/roadmap.html" class="link-clean">What Does a Java Fullstack Developer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/full-stack/roadmap.html" class="link-clean">What Does a MERN Full Stack Developer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/react-js/roadmap.html" class="link-clean">What Does a React JS Developer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/react-native/roadmap.html" class="link-clean">What Does a React Native Developer Do?</a>
+              </li>
+              <li>
+                <a href="what-does-an-ai-engineer-do.html" class="link-clean">What Does an AI Engineer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/ai-red-teaming/roadmap.html" class="link-clean">What Does an AI Red Teamer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/data-science/roadmap.html" class="link-clean">What Does a Data Scientist Do?</a>
+              </li>
+              <li>
+                <a href="what-does-a-data-engineer-do.html" class="link-clean">What Does a Data Engineer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/python/roadmap.html" class="link-clean">What Does a Python Developer Do?</a>
+              </li>
+              <li>
+                <a href="what-does-a-power-bi-developer-do.html" class="link-clean">What Does a Power BI Developer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/cloud/roadmap.html" class="link-clean">What Does a Cloud Systems Engineer Do?</a>
+              </li>
+              <li>
+                <a href="what-does-a-devops-engineer-do.html" class="link-clean">What Does a DevOps Engineer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/software-testing/roadmap.html" class="link-clean">What Does a Software Test Engineer Do?</a>
+              </li>
+              <li>
+                <a href="what-does-a-soc-analyst-do.html" class="link-clean">What Does a SOC Analyst Do?</a>
+              </li>
+              <li>
+                <a href="what-does-a-blockchain-developer-do.html" class="link-clean">What Does a Blockchain Developer Do?</a>
+              </li>
+              <li>
+                <a href="../courses/software-architect/roadmap.html" class="link-clean">What Does a Software Architect Do?</a>
+              </li>
+            </ul>
+          </div>
+          <!-- Career Roadmaps Column (15 Tracks Covered) -->
+          <div class="u-bdd974">
+            <h3 class="u-67bb93">
+              <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="u-70ec13" viewbox="0 0 24 24" width="20">
+                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+                <line x1="9" x2="9" y1="3" y2="18"></line>
+                <line x1="15" x2="15" y1="6" y2="21"></line>
+              </svg>
+              Career Roadmaps
+            </h3>
+            <ul class="u-ab5f34">
+              <li>
+                <a href="../courses/java-fullstack/beginner.html" class="link-clean">Beginner to Java Fullstack Developer</a>
+              </li>
+              <li>
+                <a href="../courses/full-stack/roadmap.html" class="link-clean">Beginner to MERN Full Stack Developer</a>
+              </li>
+              <li>
+                <a href="../courses/react-js/beginner.html" class="link-clean">Beginner to React JS Developer</a>
+              </li>
+              <li>
+                <a href="../courses/react-native/beginner.html" class="link-clean">Beginner to React Native Developer</a>
+              </li>
+              <li>
+                <a href="../courses/ai-ml/beginner.html" class="link-clean">Beginner to AI &amp; Machine Learning Engineer</a>
+              </li>
+              <li>
+                <a href="../courses/data-science/roadmap.html" class="link-clean">Beginner to Data Scientist</a>
+              </li>
+              <li>
+                <a href="../courses/data-engineering/beginner.html" class="link-clean">Beginner to Data Engineer</a>
+              </li>
+              <li>
+                <a href="../courses/python/beginner.html" class="link-clean">Beginner to Python Developer</a>
+              </li>
+              <li>
+                <a href="../courses/power-bi/roadmap.html" class="link-clean">Beginner to Power BI Analytics Engineer</a>
+              </li>
+              <li>
+                <a href="../courses/cloud/roadmap.html" class="link-clean">Beginner to Cloud Systems Architect</a>
+              </li>
+              <li>
+                <a href="../courses/devops/beginner.html" class="link-clean">Beginner to DevOps Engineer</a>
+              </li>
+              <li>
+                <a href="../courses/software-testing/roadmap.html" class="link-clean">Beginner to Software Test Engineer</a>
+              </li>
+              <li>
+                <a href="../courses/cybersecurity/beginner.html" class="link-clean">Beginner to Cybersecurity Analyst</a>
+              </li>
+              <li>
+                <a href="../courses/blockchain/beginner.html" class="link-clean">Beginner to Blockchain Developer</a>
+              </li>
+              <li>
+                <a href="../courses/software-architect/roadmap.html" class="link-clean">Beginner to Enterprise Software Architect</a>
+              </li>
+            </ul>
+          </div>
+          <!-- Industry Use Cases & Resources Column (15 Tracks Covered) -->
+          <div class="u-bdd974">
+            <h3 class="u-c33961">
+              <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="icon-warning" viewbox="0 0 24 24" width="20">
+                <rect height="20" rx="2" ry="2" width="16" x="4" y="2"></rect>
+                <line x1="9" x2="9" y1="22" y2="16"></line>
+                <line x1="15" x2="15" y1="22" y2="16"></line>
+                <line x1="9" x2="15" y1="16" y2="16"></line>
+                <path d="M8 6h2v2H8V6zm0 4h2v2H8v-2zm0 4h2v2H8v-2zm6-8h2v2h-2V6zm0 4h2v2h-2v-2zm0 4h2v2h-2v-2z"></path>
+              </svg>
+              Industry Use Cases &amp; Projects
+            </h3>
+            <ul class="u-ab5f34">
+              <li>
+                <a href="../courses/java-fullstack/projects.html" class="link-clean">Java Fullstack Enterprise Systems</a>
+              </li>
+              <li>
+                <a href="../showcase/project-portfolios.html" class="link-clean">MERN Full Stack Portfolios</a>
+              </li>
+              <li>
+                <a href="../courses/react-js/projects.html" class="link-clean">React JS Production Blueprints</a>
+              </li>
+              <li>
+                <a href="../courses/react-native/projects.html" class="link-clean">React Native Mobile App Projects</a>
+              </li>
+              <li>
+                <a href="how-ai-is-used-in-healthcare.html" class="link-clean">AI &amp; ML in Healthcare Systems</a>
+              </li>
+              <li>
+                <a href="../courses/data-science/projects.html" class="link-clean">Data Science Predictive Projects</a>
+              </li>
+              <li>
+                <a href="how-data-engineering-is-used-in-e-commerce.html" class="link-clean">Data Engineering in E-Commerce</a>
+              </li>
+              <li>
+                <a href="../courses/java-fullstack/comparison.html" class="link-clean">Python vs Java Scripting Comparison</a>
+              </li>
+              <li>
+                <a href="how-power-bi-is-used-in-manufacturing.html" class="link-clean">Power BI in Manufacturing Dashboards</a>
+              </li>
+              <li>
+                <a href="../courses/cloud/certifications.html" class="link-clean">AWS Cloud Infrastructure Certs</a>
+              </li>
+              <li>
+                <a href="how-devops-is-used-in-software-companies.html" class="link-clean">DevOps in Software Companies</a>
+              </li>
+              <li>
+                <a href="../showcase/student-projects.html" class="link-clean">Software Testing Automation Labs</a>
+              </li>
+              <li>
+                <a href="../courses/cybersecurity/projects.html" class="link-clean">SOC Analyst &amp; Hacking Projects</a>
+              </li>
+              <li>
+                <a href="../courses/blockchain/projects.html" class="link-clean">Web3 &amp; Blockchain Smart Contracts</a>
+              </li>
+              <li>
+                <a href="../comparisons/cacts-vs-classroom-vs-ai.html" class="link-clean">Software Architect Design Principles</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-programs-row">
+        <h4 class="footer-col-heading">
+          Engineering Labs &amp; Programs
+        </h4>
+        <ul class="footer-programs-grid">
+          <li><a href="../courses/java-fullstack/">Java Fullstack Training</a></li>
+          <li><a href="../courses/full-stack/">Full Stack Web (MERN)</a></li>
+          <li><a href="../courses/react-js/">React JS Development</a></li>
+          <li><a href="../courses/react-native/">React Native Mobile</a></li>
+          <li><a href="../courses/ai-ml/">AI & Machine Learning</a></li>
+          <li><a href="../courses/ai-red-teaming/">AI Red Teaming</a></li>
+          <li><a href="../courses/data-science/">Data Science Analytics</a></li>
+          <li><a href="../courses/data-engineering/">Data Engineering ETL</a></li>
+          <li><a href="../courses/python/">Python Scripting Lab</a></li>
+          <li><a href="../courses/devops/">DevOps Engineering</a></li>
+          <li><a href="../courses/cloud/">Cloud Systems Architecture</a></li>
+          <li><a href="../courses/power-bi/">Power BI Analytics</a></li>
+          <li><a href="../courses/software-testing/">Software Testing Lab</a></li>
+          <li><a href="../courses/cybersecurity/">Cybersecurity Operations</a></li>
+          <li><a href="../courses/blockchain/">Blockchain Development</a></li>
+          <li><a href="../courses/software-architect/">Software Architect Lab</a></li>
+        </ul>
+      </div>
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-brand-title">CACTS</a>
+        <p>
+          Centre of Advanced Computer Training and Studies. Providing
+          practical, one-to-one virtual software training and internships on
+          real company projects since 2012.
+        </p>
+        <div class="footer-social footer-social-row">
+          <a aria-label="Facebook" href="https://www.facebook.com/cactspune/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/company/cacts/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect height="12" width="4" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a aria-label="Instagram" href="https://www.instagram.com/cacts_pune/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+          </a>
+          <a aria-label="YouTube" href="https://www.youtube.com/@CACTSPune" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+              </path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Institutional Links</h4>
+        <ul class="list-unstyled">
+          <li><a href="../about.html">About CACTS</a></li>
+          <li><a href="../academic-projects.html">Academic Projects</a></li>
+          <li><a href="../ojt-internship.html">College OJT &amp; Internships</a></li>
+          <li><a href="../courses/index.html">1-to-1 Mentoring Model</a></li>
+          <li><a href="../showcase/internship-on-live-projects.html">Live Projects Internship</a></li>
+          <li><a href="../comparisons/cacts-vs-classroom-vs-ai.html">CACTS vs Classroom vs AI</a></li>
+          <li><a href="../reviews.html">Success Reviews</a></li>
+          <li><a href="../faqs.html">Institutional FAQs</a></li>
+          <li><a href="../jobs/index.html">Current Openings</a></li>
+          <li><a href="../locations/index.html">Software Training Pune</a></li>
+          <li><a href="../tools/free-career-guidance.html">Free Career Guidance</a></li>
+          <li><a href="../contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Learning Portals</h4>
+        <ul class="list-unstyled">
+          <li><a href="../tools/index.html">Interactive Tools Suite</a></li>
+          <li><a href="../tools/pune-it-salary-calculator.html">Pune IT Salary Calculator</a></li>
+          <li><a href="../tools/pune-it-salary-report.html">Pune IT Salary Report 2026</a></li>
+          <li><a href="../tools/course-recommendation-quiz.html">Course Finder Quiz</a></li>
+          <li><a href="../tools/free-skill-assessment.html">Skill Assessment</a></li>
+          <li><a href="../tools/career-roadmaps.html">Career Roadmaps</a></li>
+          <li><a href="../guides/index.html">Career &amp; Tech Guides</a></li>
+          <li><a href="../showcase/index.html">Student Project Showcase</a></li>
+          <li><a href="../comparisons/technology-comparisons.html">Tech Comparisons</a></li>
+          <li><a href="../tools/live-code-compiler.html">Live Code &amp; Syntax Validator</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact CACTS</h4>
+        <p class="mb-2">
+          First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune,
+          Maharashtra 411023
+        </p>
+        <p class="mb-2">
+          <strong>Phone:</strong> +91 96655 66357
+        </p>
+        <p><strong>Hours:</strong> Everyday: 8:00 AM - 10:00 PM</p>
+      </div>
+    </div>
+    <!-- Trust Credentials & Accreditations -->
+    <div class="footer-bottom-bar">
+      <div class="footer-desc-text">
+        <strong>Pedagogical Standards &amp; Corporate Onboarding Alignment:</strong>
+        Our curricula and git code review models are designed in alignment
+        with ISO 29993:2017 standards for non-formal education training and
+        software engineering industry practices. *Self-declared alignment for
+        educational service quality.
+      </div>
+      <div class="footer-trust-strip">
+        <!-- ISO Compliant Badge -->
+        <div class="footer-badge-accent"
+          title="Self-declared pedagogical alignment with standard ISO 29993:2017 parameters for non-formal learning providers.">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          ISO 29993:2017 ALIGNED*
+        </div>
+        <!-- Developer Led Badge -->
+        <div class="footer-badge-primary">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <rect height="14" rx="2" ry="2" width="20" x="2" y="3"></rect>
+            <line x1="2" x2="22" y1="20" y2="20"></line>
+            <line x1="12" x2="12" y1="17" y2="20"></line>
+          </svg>
+          100% DEVELOPER LED
+        </div>
+        <!-- Reg Badge -->
+        <div class="footer-badge-warning">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <rect height="20" rx="2" ry="2" width="16" x="4" y="2"></rect>
+            <line x1="9" x2="9" y1="22" y2="16"></line>
+            <line x1="15" x2="15" y1="22" y2="16"></line>
+            <line x1="9" x2="15" y1="16" y2="16"></line>
+            <path d="M8 6h2v2H8V6zm0 4h2v2H8v-2zm0 4h2v2H8v-2zm6-8h2v2h-2V6zm0 4h2v2h-2v-2zm0 4h2v2h-2v-2z"></path>
+          </svg>
+          ESTD. 2012 IN PUNE
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="text-left">
+        <p>
+          © <span id="footer-year">2026</span> CACTS - Centre of Advanced
+          Computer Training and Studies. All rights reserved.
+        </p>
+        <p class="footer-address">
+          First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune,
+          Maharashtra 411023
+        </p>
+      </div>
+      <div class="btn-row">
+        <a href="../sitemap.html" class="footer-link">Sitemap</a>
+        <span class="footer-link-divider">|</span>
+        <a href="../feeds/index.html" class="footer-link">RSS Feeds</a>
+        <span class="footer-link-divider">|</span>
+        <a href="../privacy-policy.html" class="footer-link">Privacy Policy</a>
+        <span class="footer-link-divider">|</span>
+        <a href="../terms-conditions.html" class="footer-link">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+  <!-- Floating Contacts -->
+  <div class="floating-ctas">
+    <a aria-label="Chat on WhatsApp" class="cta-circle cta-whatsapp"
+      href="https://wa.me/919665566357?text=Hi%20CACTS,%20I%20have%20an%20inquiry%20regarding%20the%201-to-1%20mentorship."
+      target="_blank">
+      <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="2.5" class="va-middle-cta" viewbox="0 0 24 24" width="24">
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+        </path>
+      </svg>
+    </a>
+    <a aria-label="Call CACTS" class="cta-circle cta-call" href="tel:+919665566357">
+      <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="2.5" class="va-middle" viewbox="0 0 24 24" width="20">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+        </path>
+      </svg>
+    </a>
+  </div>
+  <!-- Script Links -->
+  <script src="../js/main.js"></script>
+</body>
+
+</html>

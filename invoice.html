@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Student Invoicing &amp; Fee Receipts Portal | CACTS Pune</title>
+  <meta
+    content="Official Student Invoicing, Fee Ledger &amp; Installment Payment Receipts Portal for CACTS (Centre of Advanced Computer Training and Studies) Pune."
+    name="description" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <!-- OpenGraph & Twitter Social Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Student Invoicing &amp; Fee Receipts Portal | CACTS Pune" />
+  <meta property="og:description"
+    content="Official Student Billing Statement, Fee Breakdown &amp; Installment Payment Receipts Portal for CACTS Pune." />
+  <meta property="og:url" content="https://cactslearn.github.io/invoice.html" />
+  <meta property="og:image" content="https://cactslearn.github.io/images/cacts-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Student Invoicing &amp; Fee Receipts Portal | CACTS Pune" />
+  <meta name="twitter:description"
+    content="Official Student Billing Statement, Fee Breakdown &amp; Installment Payment Receipts Portal for CACTS Pune." />
+  <meta name="twitter:image" content="https://cactslearn.github.io/images/cacts-logo.png" />
+
+  <link href="https://cactslearn.github.io/invoice.html" rel="canonical" />
+
+  <!-- Standard Site CSS -->
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/document-portal.css" rel="stylesheet" />
+  <link href="css/invoicing.css" rel="stylesheet" />
+  <link href="css/social-share.css" rel="stylesheet" />
+  <script src="js/social-share-engine.js" defer></script>
+
+  <!-- Google Fonts for Corporate Tax Invoice Typography & Signatures -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- External JS Libraries for QR Codes & PDF/PNG Export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- JSON-LD Structured Data for Invoice Page -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "LocalBusiness",
+    "EducationalOrganization",
+    "Organization"
+  ],
+  "name": "CACTS - Centre of Advanced Computer Training and Studies",
+  "image": "https://cactslearn.github.io/images/cacts-logo.png",
+  "url": "https://cactslearn.github.io/",
+  "telephone": "+919665566357",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane",
+    "addressLocality": "Pune",
+    "addressRegion": "Maharashtra",
+    "postalCode": "411023",
+    "addressCountry": "IN"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cactslearn.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Course Invoices & Receipts",
+      "item": "https://cactslearn.github.io/invoice.html"
+    }
+  ]
+}
+  </script>
+
+
+  <!-- RSS 2.0 Auto-Discovery Links -->
+  <link rel="alternate" type="application/rss+xml" title="CACTS Master Updates"
+    href="https://cactslearn.github.io/feeds/rss-main.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Tech Jobs &amp; Internships"
+    href="https://cactslearn.github.io/feeds/rss-jobs.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Tech Career Guides"
+    href="https://cactslearn.github.io/feeds/rss-guides.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Engineering Courses"
+    href="https://cactslearn.github.io/feeds/rss-courses.xml" />
+</head>
+
+<body>
+
+  <!-- Site Header - Matching verify.html -->
+  <header class="site-header">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <span>CACTS</span>
+        </a>
+      </div>
+      <button aria-label="Toggle navigation menu" class="mobile-menu-btn">
+        <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+          stroke-width="2" class="va-middle" viewbox="0 0 24 24" width="24">
+          <line x1="3" x2="21" y1="12" y2="12"></line>
+          <line x1="3" x2="21" y1="6" y2="6"></line>
+          <line x1="3" x2="21" y1="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav aria-label="Main Navigation" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="showcase/internship-on-live-projects.html">Live Internship</a>
+        <a href="courses/index.html">1-to-1 Model</a>
+        <a href="tools/free-career-guidance.html">Career Guidance</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faqs.html">FAQs</a>
+        <button aria-label="Toggle Theme" class="theme-toggle-btn" id="theme-toggle">
+          <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" class="sun-icon d-block">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="2" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="23" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" class="moon-icon d-none">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a
+          href="https://wa.me/919665566357?text=Hi%20CACTS%2C%20I%27m%20interested%20in%20booking%20a%20free%201-to-1%20demo%20session."
+          target="_blank" class="btn btn-accent badge-dark-text">Book Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area - Exactly matching verify.html padding and structure -->
+  <main class="pt-32">
+    <section aria-labelledby="invoice-h1" class="tech-section">
+
+      <!-- Breadcrumbs -->
+      <nav aria-label="Breadcrumb" class="u-09d055">
+        <a href="index.html" class="text-accent">Home</a> &gt;
+        <span class="text-primary">Course Invoices &amp; Receipts</span>
+      </nav>
+
+      <h1 class="section-title" id="invoice-h1">Student Invoicing &amp; Fee Receipts</h1>
+      <p class="section-subtitle">Official Student Billing Statement, Fee Breakdown &amp; Installment Receipts Portal
+      </p>
+
+      <!-- Control Panel Card -->
+      <div class="control-panel-card">
+        <div class="control-panel-row-top">
+          <div class="search-box-group">
+            <input type="text" id="mobileInput" placeholder="Registered 10-Digit Mobile (e.g. 9876543210)"
+              maxlength="10" />
+            <select id="monthSelect" title="Admission Month">
+              <option value="1">Jan (01)</option>
+              <option value="2">Feb (02)</option>
+              <option value="3">Mar (03)</option>
+              <option value="4">Apr (04)</option>
+              <option value="5">May (05)</option>
+              <option value="6">Jun (06)</option>
+              <option value="7">Jul (07)</option>
+              <option value="8">Aug (08)</option>
+              <option value="9">Sep (09)</option>
+              <option value="10" selected>Oct (10)</option>
+              <option value="11">Nov (11)</option>
+              <option value="12">Dec (12)</option>
+            </select>
+            <select id="yearSelect" title="Admission Year">
+              <option value="2024">2024</option>
+              <option value="2025">2025</option>
+              <option value="2026" selected>2026</option>
+              <option value="2027">2027</option>
+            </select>
+            <button id="fetchInvoiceBtn" onclick="handleManualSearch()" class="btn btn-primary u-9830b6">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              Get Invoice &amp; Receipts
+            </button>
+          </div>
+        </div>
+
+        <div class="action-btn-group">
+          <!-- View Switcher -->
+          <div class="view-toggle-group">
+            <button class="view-toggle-btn active" id="btnViewInvoice" onclick="switchView('invoice')">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+              Master Tax Invoice
+            </button>
+            <button class="view-toggle-btn" id="btnViewReceipt" onclick="switchView('receipt')">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              Payment Receipts (<span id="receiptCountBadge">0</span>)
+            </button>
+          </div>
+
+          <!-- Document Selector (when multiple invoices/receipts exist) -->
+          <div class="u-5a3f2f">
+            <select id="receiptSelect" onchange="renderSpecificReceipt(this.value)"
+              class="u-26086f">
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+
+          <!-- Actions -->
+          <div class="u-830d01">
+            <button class="btn btn-secondary" id="downloadPdfBtn" onclick="downloadDocumentPDF()" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download PDF
+            </button>
+            <button class="btn btn-secondary" id="printDocBtn" onclick="window.print()" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              Print
+            </button>
+            <button class="btn btn-secondary" id="copyShareBtn" onclick="copyDocumentLink()" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              Copy Link
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Status Alert Banner - Matching verify.html -->
+      <div class="status-alert" id="statusBanner">
+        <div class="status-alert-info" id="statusInfo">
+          <!-- Dynamically populated -->
+        </div>
+        <span id="statusTimestamp"></span>
+      </div>
+
+      <!-- Document Viewport -->
+      <div class="invoice-viewport">
+
+        <!-- ========================================================
+             1. MASTER COURSE / TAX INVOICE CANVAS
+             ======================================================== -->
+        <div id="invoiceCanvas" style="display: none;">
+          <div class="doc-watermark">CACTS OFFICIAL INVOICE</div>
+
+          <!-- Document Header -->
+          <div class="doc-header">
+            <div class="doc-brand-block">
+              <img src="images/cacts-logo.png" alt="CACTS Logo" class="doc-brand-logo" />
+              <div>
+                <div class="doc-brand-title">CENTRE OF ADVANCED COMPUTER TRAINING AND STUDIES</div>
+                <div class="doc-brand-sub">
+                  First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune, MH 411023<br />
+                  Autonomous IT Education &amp; Research Academy &bull; Reg. Estd. 2012 &bull; Contact: +91 96655 66357
+                </div>
+              </div>
+            </div>
+            <div class="doc-type-badge-container">
+              <div class="doc-type-pill">COURSE TAX INVOICE</div>
+              <div class="doc-number-text" id="invNumberDisplay">CACTS-202610-001</div>
+              <div class="doc-date-text" id="invDateDisplay">Generated: Real-Time</div>
+            </div>
+          </div>
+
+          <!-- Meta Grid (Student & Program Details) -->
+          <div class="doc-meta-grid">
+            <div>
+              <div class="meta-box-title">Billed To (Student Information)</div>
+              <div class="meta-box-name" id="invStudentName">Student Name</div>
+              <div class="meta-box-detail"><strong>Registered Mobile:</strong> <span
+                  id="invMobileNumber">9876543210</span></div>
+              <div class="meta-box-detail"><strong>Enrollment / Joining Date:</strong> <span
+                  id="invJoiningDate">2026-10-05</span></div>
+            </div>
+            <div>
+              <div class="meta-box-title">Course &amp; Training Details</div>
+              <div class="meta-box-name" id="invCourseName">Software Engineering Lab</div>
+              <div class="meta-box-detail"><strong>Pedagogy:</strong> 1-to-1 Developer Mentoring &amp; Live Staging
+              </div>
+              <div class="meta-box-detail"><strong>Payment Status:</strong> <span id="invStatusPillInline"
+                  class="status-pill-badge partial">PARTIAL PAYMENT</span></div>
+            </div>
+          </div>
+
+          <!-- Fee Breakdown Table -->
+          <div class="doc-section-heading">Course Fee Structure &amp; Scholarship Breakdown</div>
+          <table class="doc-table fee-breakdown-table" id="feeBreakdownTable">
+            <colgroup>
+              <col class="fee-col-sr">
+              <col class="fee-col-course">
+              <col class="fee-col-sac">
+              <col class="fee-col-standard">
+              <col class="fee-col-scholarship">
+              <col class="fee-col-net">
+            </colgroup>
+            <thead>
+              <tr>
+                <th class="fee-col-sr text-center">Sr.</th>
+                <th class="fee-col-course">Program / Course Particulars</th>
+                <th class="fee-col-sac text-center">SAC Code</th>
+                <th class="fee-col-standard text-right">Standard Fee</th>
+                <th class="fee-col-scholarship text-right">Scholarship</th>
+                <th class="fee-col-net text-right">Net Payable</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="fee-col-sr text-center u-93d1d3">1</td>
+                <td class="fee-col-course">
+                  <div class="u-dccfc6" id="tableCourseTitle">Java Full
+                    Stack Development</div>
+                  <div class="u-a283b6">Comprehensive 1-to-1 Mentorship,
+                    Practical Architecture &amp; Live Staging</div>
+                </td>
+                <td class="fee-col-sac text-center u-71e94d">999293</td>
+                <td id="tableGrossFee" class="fee-col-standard text-right u-f74950">&#8377; 19,999.00</td>
+                <td id="tableDiscount" class="fee-col-scholarship text-right u-dc28b4">- &#8377; 1,999.00</td>
+                <td class="fee-col-net text-right u-f74950"><strong id="tableNetFee"
+                    class="u-d9b7ba">&#8377; 18,000.00</strong></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Installment Payments Ledger Table -->
+          <div class="doc-section-heading">Installment Payments Ledger &amp; Received Receipts</div>
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th class="u-29bfe8">Receipt No.</th>
+                <th class="u-24fd43">Payment Date</th>
+                <th class="u-3ea134">Transaction / UTR</th>
+                <th class="u-29bfe8 text-right">Amount (&#8377;)</th>
+                <th class="u-29bfe8 text-right">Running Paid</th>
+                <th class="u-f7c4e5 text-right">Balance Due</th>
+              </tr>
+            </thead>
+            <tbody id="paymentsLedgerBody">
+              <!-- Dynamically populated rows -->
+            </tbody>
+          </table>
+
+          <!-- Full-Width In-Words & Status Strip -->
+          <div class="summary-words-strip">
+            <div class="words-content">
+              <div class="words-line">
+                <span class="words-label">Total&nbsp;Amount&nbsp;Paid&nbsp;in&nbsp;Words:</span>
+                <span class="words-val" id="wordsAmountPaid">Rupees&nbsp;Eight&nbsp;Thousand&nbsp;Only</span>
+              </div>
+              <div class="words-line">
+                <span class="words-label">Outstanding&nbsp;Balance&nbsp;in&nbsp;Words:</span>
+                <span class="words-val balance" id="wordsBalanceDue">Rupees&nbsp;Ten&nbsp;Thousand&nbsp;Only</span>
+              </div>
+            </div>
+            <div id="invStatusPillSummary" class="status-pill-badge partial">
+              PARTIAL PAYMENT &bull; BALANCE PENDING
+            </div>
+          </div>
+
+          <!-- Full-Width Financial Statement & Final Account Standing Table -->
+          <div class="doc-section-heading">Financial Statement &amp; Final Account Standing</div>
+          <table class="doc-table summary-ledger-table">
+            <colgroup>
+              <col class="u-84b99a">
+              <col class="u-116a4e">
+            </colgroup>
+            <tbody>
+              <tr>
+                <td class="total-label">Total&nbsp;Standard&nbsp;Course&nbsp;Fees:</td>
+                <td class="total-value" id="summaryGrossFee">&#8377; 19,999.00</td>
+              </tr>
+              <tr>
+                <td class="total-label">Institutional&nbsp;Scholarship&nbsp;/&nbsp;Special&nbsp;Discount:</td>
+                <td id="summaryDiscount" class="total-value u-3fad52">- &#8377; 1,999.00</td>
+              </tr>
+              <tr class="net-payable-row">
+                <td class="total-label">Net&nbsp;Course&nbsp;Fees&nbsp;Payable&nbsp;(Gross&nbsp;Fee&nbsp;&minus;&nbsp;Scholarship):</td>
+                <td class="total-value" id="summaryNetFee">&#8377; 18,000.00</td>
+              </tr>
+              <tr>
+                <td class="total-label">Total&nbsp;Installment&nbsp;Payments&nbsp;Received&nbsp;to&nbsp;Date:</td>
+                <td id="summaryTotalPaid" class="total-value u-3fad52">&#8377; 8,000.00</td>
+              </tr>
+              <tr class="balance-due-row" id="summaryBalanceRow">
+                <td class="total-label" id="summaryBalanceLabel">Remaining&nbsp;Outstanding&nbsp;Balance&nbsp;Due:</td>
+                <td class="total-value" id="summaryBalanceDue">&#8377; 10,000.00</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Auth Footer (QR, Seal, Signatures) -->
+          <div class="doc-auth-footer">
+            <div class="auth-qr-block">
+              <div class="auth-qr-img" id="invQrCodeContainer"></div>
+              <div class="auth-qr-caption">
+                <strong>Instant Verification</strong><br />
+                Scan this QR code to verify this live student billing record on CACTS Central Registry.
+              </div>
+            </div>
+
+            <div class="auth-seal-block">
+              <svg class="official-gold-seal-svg" width="80" height="80" viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="invSealGoldGrad" cx="50%" cy="50%" r="50%" fx="30%" fy="30%">
+                    <stop offset="0%" stop-color="#fffbeb" />
+                    <stop offset="60%" stop-color="#fef3c7" />
+                    <stop offset="100%" stop-color="#fde68a" />
+                  </radialGradient>
+                  <linearGradient id="invSealBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#d97706" />
+                    <stop offset="50%" stop-color="#b45309" />
+                    <stop offset="100%" stop-color="#92400e" />
+                  </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="48" fill="url(#invSealGoldGrad)" stroke="url(#invSealBorderGrad)"
+                  stroke-width="2.5" />
+                <circle cx="50" cy="50" r="43.5" fill="none" stroke="#d97706" stroke-width="1.2"
+                  stroke-dasharray="2.5,2.5" />
+                <circle cx="50" cy="50" r="39" fill="none" stroke="#b45309" stroke-width="1.5" />
+                <circle cx="50" cy="50" r="28" fill="#fffdf5" stroke="#d97706" stroke-width="1" />
+                <text x="50" y="24" text-anchor="middle" font-family="'Montserrat', 'Inter', sans-serif" font-size="7.5"
+                  font-weight="800" fill="#78350f" letter-spacing="0.8">CACTS PUNE</text>
+                <text x="50" y="38" text-anchor="middle" font-size="9" fill="#d97706">★ ★ ★</text>
+                <text x="50" y="52" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8"
+                  font-weight="900" fill="#92400e" letter-spacing="1">ACCOUNTS</text>
+                <text x="50" y="63" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="6.5"
+                  font-weight="800" fill="#047857" letter-spacing="0.8">VERIFIED</text>
+                <text x="50" y="80" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="6.5"
+                  font-weight="700" fill="#78350f" letter-spacing="0.5">ESTD. 2012</text>
+              </svg>
+            </div>
+
+            <div class="auth-sig-block">
+              <div class="auth-signature-script">Sheetal Shinde</div>
+              <div class="auth-sig-line"></div>
+              <div class="auth-sig-name">Sheetal Shinde</div>
+              <div class="auth-sig-title">Managing Director &amp; Accounts Desk</div>
+              <div class="auth-sig-title u-1fec8e">CACTS Pune &bull;
+                Estd. 2012</div>
+            </div>
+          </div>
+
+          <div class="doc-legal-disclaimer">
+            This is a computer-generated official billing document issued by Centre of Advanced Computer Training and
+            Studies (CACTS). Fees paid cover 1-to-1 developer mentoring, practical lab infrastructure, code reviews, and
+            live project staging.
+          </div>
+        </div>
+
+
+        <!-- ========================================================
+             2. INDIVIDUAL PAYMENT RECEIPT VOUCHER CANVAS
+             ======================================================== -->
+        <div id="receiptCanvas" style="display: none;">
+          <div class="doc-watermark">PAYMENT RECEIPT</div>
+
+          <div class="receipt-voucher-box">
+            <div class="receipt-corner-deco receipt-corner-tl"></div>
+            <div class="receipt-corner-deco receipt-corner-tr"></div>
+            <div class="receipt-corner-deco receipt-corner-bl"></div>
+            <div class="receipt-corner-deco receipt-corner-br"></div>
+
+            <!-- Receipt Header -->
+            <div class="doc-header u-fcf5cb">
+              <div class="doc-brand-block">
+                <img src="images/cacts-logo.png" alt="CACTS Logo" class="doc-brand-logo" />
+                <div>
+                  <div class="doc-brand-title">CENTRE OF ADVANCED COMPUTER TRAINING AND STUDIES</div>
+                  <div class="doc-brand-sub">
+                    First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune, MH 411023<br />
+                    Autonomous IT Education &amp; Research Academy &bull; Reg. Estd. 2012 &bull; Contact: +91 96655
+                    66357
+                  </div>
+                </div>
+              </div>
+              <div class="doc-type-badge-container">
+                <div class="doc-type-pill u-227314">PAYMENT
+                  RECEIPT</div>
+                <div class="doc-number-text" id="rcptNumberDisplay">CACTS-R-001</div>
+                <div class="doc-date-text" id="rcptDateDisplay">Date: 2026-10-05</div>
+              </div>
+            </div>
+
+            <!-- Receipt Amount Highlight Badge -->
+            <div
+              class="u-e72815">
+              <div class="receipt-amount-display-badge">
+                <span>AMOUNT RECEIVED:</span>
+                <span id="rcptAmountBadge" class="u-138865">&#8377; 5,000.00</span>
+              </div>
+              <div class="u-ba23fc">
+                <strong>Invoice Reference:</strong> <span id="rcptInvoiceRef">CACTS-202610-001</span>
+              </div>
+            </div>
+
+            <!-- Voucher Formal Wording -->
+            <div class="receipt-row-lead">
+              Received with thanks from Mr. / Ms. <span class="receipt-fill-line" id="rcptStudentName">Rahul
+                Patil</span> (Registered Mobile: <span class="receipt-fill-line" id="rcptMobile">9876543210</span>) the
+              sum of <span id="rcptWordsAmount" class="receipt-fill-line u-3fad52">Rupees&nbsp;Five&nbsp;Thousand&nbsp;Only</span> towards payment for <span class="receipt-fill-line" id="rcptCourseName">Java Full Stack
+                Development</span> (1-to-1 Developer Mentoring &amp; Live Staging Program).
+            </div>
+
+            <!-- Transaction Details Box -->
+            <div
+              class="u-f517f1">
+              <div class="u-3ec48a">
+                <div>
+                  <div
+                    class="u-0b9177">
+                    Transaction / UTR Reference</div>
+                  <div
+                    class="u-06d4af"
+                    id="rcptTxnNumber">UPI123456789</div>
+                </div>
+                <div>
+                  <div
+                    class="u-0b9177">
+                    Payment Mode</div>
+                  <div
+                    class="u-894578"
+                    id="rcptPaymentMode">Digital Transfer / UPI</div>
+                </div>
+                <div>
+                  <div
+                    class="u-0b9177">
+                    Installment Sequence</div>
+                  <div
+                    class="u-894578"
+                    id="rcptSequence">Installment 1</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Installment Account Standing Strip -->
+            <div class="doc-section-heading">Account Standing After This Installment</div>
+            <table class="doc-table u-8ced3a">
+              <thead>
+                <tr>
+                  <th class="u-7868a7">Net Total Course Fees</th>
+                  <th class="u-cfdb1b text-right">Prior Cumulative</th>
+                  <th class="u-cfdb1b text-right">This Receipt</th>
+                  <th class="u-cfdb1b text-right">Total Paid</th>
+                  <th class="u-cfdb1b text-right">Balance Due</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td id="rcptNetTotal" class="u-c73127">&#8377; 18,000.00</td>
+                  <td id="rcptPriorPaid" class="text-right u-f74950">&#8377; 0.00</td>
+                  <td
+                    id="rcptThisAmount" class="text-right u-4e4ab6">&#8377; 5,000.00</td>
+                  <td id="rcptCumulativePaid" class="text-right u-c73127">&#8377;
+                    5,000.00</td>
+                  <td
+                    id="rcptBalanceDue" class="text-right u-4254bb">&#8377; 13,000.00</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <!-- Auth Footer (QR, Seal, Signature) -->
+            <div class="doc-auth-footer">
+              <div class="auth-qr-block">
+                <div class="auth-qr-img" id="rcptQrCodeContainer"></div>
+                <div class="auth-qr-caption">
+                  <strong>Digital Payment Receipt</strong><br />
+                  Scan to verify this official fee installment receipt on CACTS live verification portal.
+                </div>
+              </div>
+
+              <div class="auth-seal-block">
+                <svg class="official-gold-seal-svg" width="80" height="80" viewBox="0 0 100 100"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="rcptSealGoldGrad" cx="50%" cy="50%" r="50%" fx="30%" fy="30%">
+                      <stop offset="0%" stop-color="#fffbeb" />
+                      <stop offset="60%" stop-color="#fef3c7" />
+                      <stop offset="100%" stop-color="#fde68a" />
+                    </radialGradient>
+                    <linearGradient id="rcptSealBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#d97706" />
+                      <stop offset="50%" stop-color="#b45309" />
+                      <stop offset="100%" stop-color="#92400e" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="50" cy="50" r="48" fill="url(#rcptSealGoldGrad)" stroke="url(#rcptSealBorderGrad)"
+                    stroke-width="2.5" />
+                  <circle cx="50" cy="50" r="43.5" fill="none" stroke="#d97706" stroke-width="1.2"
+                    stroke-dasharray="2.5,2.5" />
+                  <circle cx="50" cy="50" r="39" fill="none" stroke="#b45309" stroke-width="1.5" />
+                  <circle cx="50" cy="50" r="28" fill="#fffdf5" stroke="#d97706" stroke-width="1" />
+                  <text x="50" y="24" text-anchor="middle" font-family="'Montserrat', 'Inter', sans-serif"
+                    font-size="7.5" font-weight="800" fill="#78350f" letter-spacing="0.8">CACTS PUNE</text>
+                  <text x="50" y="38" text-anchor="middle" font-size="9" fill="#047857">★ ★ ★</text>
+                  <text x="50" y="52" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8"
+                    font-weight="900" fill="#047857" letter-spacing="1">RECEIPT</text>
+                  <text x="50" y="63" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="6.5"
+                    font-weight="800" fill="#047857" letter-spacing="0.8">CLEARED</text>
+                  <text x="50" y="80" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="6.5"
+                    font-weight="700" fill="#78350f" letter-spacing="0.5">ESTD. 2012</text>
+                </svg>
+              </div>
+
+              <div class="auth-sig-block">
+                <div class="auth-signature-script">Sheetal Shinde</div>
+                <div class="auth-sig-line"></div>
+                <div class="auth-sig-name">Sheetal Shinde</div>
+                <div class="auth-sig-title">Accounts Officer &bull; CACTS Pune</div>
+                <div class="auth-sig-title u-1fec8e">CACTS Pune
+                  &bull; Estd. 2012</div>
+              </div>
+            </div>
+
+            <div class="doc-legal-disclaimer">
+              This receipt constitutes official acknowledgment of fee installment receipt. Subject to bank clearance for
+              cheque/transfer transactions.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Error Display Card -->
+      <div class="error-display-card" id="errorCard">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2"
+          class="mb-4">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+        <h2 id="errorTitle"
+          class="u-77b7f2">Record Not Found
+        </h2>
+        <p id="errorDesc" class="u-190634">
+          No billing record found for the provided details. Please verify your registered mobile number and admission
+          month.
+        </p>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Site Footer - Exactly matching verify.html -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-programs-row">
+        <h4 class="footer-col-heading">
+          Engineering Labs &amp; Programs
+        </h4>
+        <ul class="footer-programs-grid">
+          <li><a href="courses/java-fullstack/">Java Fullstack Training</a></li>
+          <li><a href="courses/full-stack/">Full Stack Web (MERN)</a></li>
+          <li><a href="courses/react-js/">React JS Development</a></li>
+          <li><a href="courses/react-native/">React Native Mobile</a></li>
+          <li><a href="courses/ai-ml/">AI & Machine Learning</a></li>
+          <li><a href="courses/ai-red-teaming/">AI Red Teaming</a></li>
+          <li><a href="courses/data-science/">Data Science Analytics</a></li>
+          <li><a href="courses/data-engineering/">Data Engineering ETL</a></li>
+          <li><a href="courses/python/">Python Scripting Lab</a></li>
+          <li><a href="courses/devops/">DevOps Engineering</a></li>
+          <li><a href="courses/cloud/">Cloud Systems Architecture</a></li>
+          <li><a href="courses/power-bi/">Power BI Analytics</a></li>
+          <li><a href="courses/software-testing/">Software Testing Lab</a></li>
+          <li><a href="courses/cybersecurity/">Cybersecurity Operations</a></li>
+          <li><a href="courses/blockchain/">Blockchain Development</a></li>
+          <li><a href="courses/software-architect/">Software Architect Lab</a></li>
+        </ul>
+      </div>
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-title">CACTS</a>
+        <p>
+          Centre of Advanced Computer Training and Studies. Providing
+          practical, one-to-one virtual software training and internships on
+          real company projects since 2012.
+        </p>
+        <div class="footer-social footer-social-row">
+          <a aria-label="Facebook" href="https://www.facebook.com/cactspune/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/company/cacts/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect height="12" width="4" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a aria-label="Instagram" href="https://www.instagram.com/cacts_pune/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+          </a>
+          <a aria-label="YouTube" href="https://www.youtube.com/@CACTSPune" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+              </path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Institutional Links</h4>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About CACTS</a></li>
+          <li><a href="academic-projects.html">Academic Projects</a></li>
+          <li><a href="ojt-internship.html">College OJT &amp; Internships</a></li>
+          <li><a href="courses/index.html">1-to-1 Mentoring Model</a></li>
+          <li><a href="showcase/internship-on-live-projects.html">Live Projects Internship</a></li>
+          <li><a href="comparisons/cacts-vs-classroom-vs-ai.html">CACTS vs Classroom vs AI</a></li>
+          <li><a href="reviews.html">Success Reviews</a></li>
+          <li><a href="faqs.html">Institutional FAQs</a></li>
+          <li><a href="jobs/index.html">Current Openings</a></li>
+          <li><a href="locations/index.html">Software Training Pune</a></li>
+          <li><a href="tools/free-career-guidance.html">Free Career Guidance</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Learning Portals</h4>
+        <ul class="list-unstyled">
+          <li><a href="tools/index.html">Interactive Tools Suite</a></li>
+          <li><a href="tools/pune-it-salary-calculator.html">Pune IT Salary Calculator</a></li>
+          <li><a href="tools/pune-it-salary-report.html">Pune IT Salary Report 2026</a></li>
+          <li><a href="tools/course-recommendation-quiz.html">Course Finder Quiz</a></li>
+          <li><a href="tools/free-skill-assessment.html">Skill Assessment</a></li>
+          <li><a href="tools/career-roadmaps.html">Career Roadmaps</a></li>
+          <li><a href="guides/index.html">Career &amp; Tech Guides</a></li>
+          <li><a href="showcase/index.html">Student Project Showcase</a></li>
+          <li><a href="comparisons/technology-comparisons.html">Tech Comparisons</a></li>
+          <li><a href="tools/live-code-compiler.html">Live Code &amp; Syntax Validator</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact CACTS</h4>
+        <p class="mb-2">
+          First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune,
+          Maharashtra 411023
+        </p>
+        <p class="mb-2">
+          <strong>Phone:</strong> +91 96655 66357
+        </p>
+        <p><strong>Hours:</strong> Everyday: 8:00 AM - 10:00 PM</p>
+      </div>
+    </div>
+
+    <!-- Trust Credentials & Accreditations -->
+    <div class="footer-bottom-bar">
+      <div class="footer-desc-text">
+        <strong>Pedagogical Standards &amp; Corporate Onboarding Alignment:</strong>
+        Our curricula and git code review models are designed in alignment
+        with ISO 29993:2017 standards for non-formal education training and
+        software engineering industry practices. *Self-declared alignment for
+        educational service quality.
+      </div>
+      <div class="footer-trust-strip">
+        <!-- ISO Compliant Badge -->
+        <div class="footer-badge-accent"
+          title="Self-declared pedagogical alignment with standard ISO 29993:2017 parameters for non-formal learning providers.">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          ISO 29993:2017 ALIGNED*
+        </div>
+        <!-- Developer Led Badge -->
+        <div class="footer-badge-primary">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <rect height="14" rx="2" ry="2" width="20" x="2" y="3"></rect>
+            <line x1="2" y1="22" x2="22" y2="20"></line>
+            <line x1="12" y1="17" x2="12" y2="20"></line>
+          </svg>
+          100% DEVELOPER LED
+        </div>
+        <!-- Reg Badge -->
+        <div class="footer-badge-warning">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <rect height="20" rx="2" ry="2" width="16" x="4" y="2"></rect>
+            <line x1="9" x2="9" y1="22" y2="16"></line>
+            <line x1="15" x2="15" y1="22" y2="16"></line>
+            <line x1="9" x2="15" y1="16" y2="16"></line>
+            <path d="M8 6h2v2H8V6zm0 4h2v2H8v-2zm0 4h2v2H8v-2zm6-8h2v2h-2V6zm0 4h2v2h-2v-2zm0 4h2v2h-2v-2z"></path>
+          </svg>
+          ESTD. 2012 IN PUNE
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="text-left">
+        <p>
+          &copy; <span id="footer-year">2026</span> CACTS - Centre of Advanced
+          Computer Training and Studies. All rights reserved.
+        </p>
+        <p class="footer-address">
+          First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune,
+          Maharashtra 411023
+        </p>
+      </div>
+      <div class="btn-row">
+        <a href="sitemap.html" class="text-muted">Sitemap</a>
+        <span class="border-subtle">|</span>
+        <a href="feeds/index.html" class="text-muted">RSS Feeds</a>
+        <span class="border-subtle">|</span>
+        <a href="privacy-policy.html" class="text-muted">Privacy Policy</a>
+        <span class="border-subtle">|</span>
+        <a href="terms-conditions.html" class="text-muted">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Contact Buttons - Exactly matching verify.html -->
+  <div class="floating-ctas">
+    <a aria-label="Chat on WhatsApp" class="cta-circle cta-whatsapp"
+      href="https://wa.me/919665566357?text=Hi%20CACTS,%20I'm%20interested%20in%20learning%20more%20about%20your%201-to-1%20training."
+      target="_blank">
+      <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="2.5" class="va-middle-cta" viewBox="0 0 24 24" width="24">
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+        </path>
+      </svg>
+    </a>
+    <a aria-label="Call CACTS" class="cta-circle cta-call" href="tel:+919665566357">
+      <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="2.5" class="va-middle" viewBox="0 0 24 24" width="20">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+        </path>
+      </svg>
+    </a>
+  </div>
+
+  <div id="toastNotification">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastMessage">Notification</span>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/invoice-engine.js" defer></script>
+</body>
+
+</html>

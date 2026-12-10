@@ -1,0 +1,506 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Page Not Found (404) | CACTS Software Training Institute</title>
+  <meta
+    content="The page you are looking for does not exist. Browse CACTS 1-to-1 software training courses, live project internships, and career roadmaps in Pune."
+    name="description" />
+  <meta content="noindex, follow" name="robots" />
+  <link href="https://cactslearn.github.io/404.html" rel="canonical" />
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- Smart Client-Side Redirect Engine for Legacy URLs -->
+  <script>
+    (function() {
+      try {
+        var rawPath = window.location.pathname || "";
+        var cleanPath = rawPath.replace(/^\/+|\/+$/g, '');
+        var filename = cleanPath.split('/').pop();
+        if (!filename && cleanPath) filename = cleanPath;
+
+        var redirectMap = {
+          "software-training-institute-pune.html": "locations/pune.html",
+          "software-training-institute-shivane.html": "locations/pune.html",
+          "software-training-institute-karvenagar.html": "locations/karvenagar.html",
+          "software-training-institute-kothrud.html": "locations/kothrud.html",
+          "software-training-institute-sinhagad-road.html": "locations/sinhagad-road.html",
+          "software-training-institute-warje.html": "locations/warje.html",
+          "software-training-institute-hadapsar.html": "locations/hadapsar.html",
+          "software-training-institute-hinjewadi.html": "locations/hinjewadi-phase-1.html",
+          "software-training-institute-baner.html": "locations/baner.html",
+          "software-training-institute-wakad.html": "locations/wakad.html",
+          "software-training-institute-viman-nagar.html": "locations/viman-nagar.html",
+          "software-training-institute-aundh.html": "locations/aundh.html",
+
+          "react-js-training.html": "courses/react-js/",
+          "software-testing-training.html": "courses/software-testing/",
+          "data-science-training.html": "courses/data-science/",
+          "react-native-training.html": "courses/react-native/",
+          "python-training.html": "courses/python/",
+          "python-programming-training.html": "courses/python/",
+          "power-bi-training.html": "courses/power-bi/",
+          "ai-ml-training.html": "courses/ai-ml/",
+          "ai-machine-learning-training.html": "courses/ai-ml/",
+          "devops-training.html": "courses/devops/",
+          "software-architect-training.html": "courses/software-architect/",
+          "cloud-training.html": "courses/cloud/",
+          "cloud-computing-training.html": "courses/cloud/",
+          "data-engineering-training.html": "courses/data-engineering/",
+          "cybersecurity-training.html": "courses/cybersecurity/",
+          "blockchain-training.html": "courses/blockchain/",
+          "full-stack-training.html": "courses/full-stack/",
+          "java-fullstack-training.html": "courses/java-fullstack/",
+          "one-to-one-software-training.html": "courses/index.html",
+
+          "python-programming-roadmap.html": "courses/python/roadmap.html",
+          "python-roadmap.html": "courses/python/roadmap.html",
+          "data-engineering-roadmap.html": "courses/data-engineering/roadmap.html",
+          "ai-ml-roadmap.html": "courses/ai-ml/roadmap.html",
+          "ai-machine-learning-roadmap.html": "courses/ai-ml/roadmap.html",
+          "data-science-roadmap.html": "courses/data-science/roadmap.html",
+          "devops-roadmap.html": "courses/devops/roadmap.html",
+          "cloud-roadmap.html": "courses/cloud/roadmap.html",
+          "cloud-computing-roadmap.html": "courses/cloud/roadmap.html",
+          "software-testing-roadmap.html": "courses/software-testing/roadmap.html",
+          "power-bi-roadmap.html": "courses/power-bi/roadmap.html",
+          "cybersecurity-roadmap.html": "courses/cybersecurity/roadmap.html",
+
+          "course-recommendation-quiz.html": "tools/course-recommendation-quiz.html",
+          "course-readiness-check.html": "tools/course-readiness-check.html",
+          "career-roadmaps.html": "tools/career-roadmaps.html",
+          "pune-it-salary-calculator.html": "tools/pune-it-salary-calculator.html",
+          "pune-it-salary-report.html": "tools/pune-it-salary-report.html",
+          "free-career-guidance.html": "tools/free-career-guidance.html",
+          "free-skill-assessment.html": "tools/free-skill-assessment.html",
+          "free-learning-resources.html": "tools/free-learning-resources.html",
+          "live-code-compiler.html": "tools/live-code-compiler.html",
+
+          "internship-showcase.html": "showcase/internship-showcase.html",
+          "project-portfolios.html": "showcase/project-portfolios.html",
+          "student-projects.html": "showcase/student-projects.html",
+          "software-development-internship.html": "showcase/internship-on-live-projects.html",
+          "live-project-internship.html": "showcase/internship-on-live-projects.html",
+
+          "cacts-vs-classroom-vs-ai.html": "comparisons/cacts-vs-classroom-vs-ai.html",
+          "technology-comparisons.html": "comparisons/technology-comparisons.html",
+          "technology-career-guides.html": "guides/technology-career-guides.html",
+          "careers.html": "jobs/index.html"
+        };
+
+        var target = redirectMap[filename];
+
+        // Pattern matching fallback
+        if (!target && filename) {
+          if (filename.indexOf("software-training-institute-") === 0) {
+            var loc = filename.replace("software-training-institute-", "").replace(".html", "");
+            target = "locations/" + loc + ".html";
+          } else if (filename.indexOf("-training.html") !== -1) {
+            var crs = filename.replace("-training.html", "");
+            target = "courses/" + crs + "/";
+          } else if (filename.indexOf("-roadmap.html") !== -1) {
+            var rd = filename.replace("-roadmap.html", "");
+            target = "courses/" + rd + "/roadmap.html";
+          }
+        }
+
+        if (target) {
+          var dest = (window.location.origin ? window.location.origin : "") + "/" + target;
+          window._cactsRedirectTarget = dest;
+          window.location.replace(dest);
+        }
+      } catch (e) {
+        // Fallback silently if any error occurs
+      }
+    })();
+    document.addEventListener("DOMContentLoaded", function() {
+      if (window._cactsRedirectTarget) {
+        var banner = document.getElementById("redirect-banner");
+        var link = document.getElementById("redirect-banner-link");
+        if (banner && link) {
+          link.href = window._cactsRedirectTarget;
+          banner.style.display = "block";
+        }
+      }
+    });
+  </script>
+  <!-- JSON-LD BreadcrumbList Schema for 404 -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cactslearn.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "404",
+            "item": "https://cactslearn.github.io/404.html"
+          }
+        ]
+      }
+    </script>
+  <!-- Open Graph (OG) & Twitter Card Social Tags -->
+  <meta content="Page Not Found (404) | CACTS Software Training Institute" property="og:title" />
+  <meta
+    content="The page you are looking for does not exist. Browse CACTS 1-to-1 software training courses, live project internships, and career roadmaps in Pune."
+    property="og:description" />
+  <meta content="website" property="og:type" />
+  <meta content="https://cactslearn.github.io/404.html" property="og:url" />
+  <meta content="https://cactslearn.github.io/images/cacts-og-banner.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="Page Not Found (404) | CACTS Software Training Institute" name="twitter:title" />
+  <meta
+    content="The page you are looking for does not exist. Browse CACTS 1-to-1 software training courses, live project internships, and career roadmaps in Pune."
+    name="twitter:description" />
+  <meta content="https://cactslearn.github.io/images/cacts-og-banner.jpg" name="twitter:image" />
+  <!-- RSS 2.0 Auto-Discovery Links -->
+  <link rel="alternate" type="application/rss+xml" title="CACTS Master Updates" href="https://cactslearn.github.io/feeds/rss-main.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Tech Jobs &amp; Internships" href="https://cactslearn.github.io/feeds/rss-jobs.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Tech Career Guides" href="https://cactslearn.github.io/feeds/rss-guides.xml" />
+  <link rel="alternate" type="application/rss+xml" title="CACTS Engineering Courses" href="https://cactslearn.github.io/feeds/rss-courses.xml" />
+</head>
+
+<body>
+  <!-- Header / Navigation (Will be synchronized by sync script) -->
+  <header class="site-header">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <span>CACTS</span>
+        </a>
+      </div>
+      <button aria-label="Toggle navigation menu" class="mobile-menu-btn">
+        <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+          stroke-width="2" class="va-middle" viewbox="0 0 24 24" width="24">
+          <line x1="3" x2="21" y1="12" y2="12"></line>
+          <line x1="3" x2="21" y1="6" y2="6"></line>
+          <line x1="3" x2="21" y1="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav aria-label="Main Navigation" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="showcase/internship-on-live-projects.html">Live Internship</a>
+        <a href="courses/index.html">1-to-1 Model</a>
+        <a href="tools/free-career-guidance.html">Career Guidance</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faqs.html">FAQs</a>
+        <button aria-label="Toggle Theme" class="theme-toggle-btn" id="theme-toggle">
+          <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" class="sun-icon d-block">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" x2="12" y1="1" y2="3"></line>
+            <line x1="12" x2="12" y1="21" y2="23"></line>
+            <line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+            <line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+            <line x1="1" x2="3" y1="12" y2="12"></line>
+            <line x1="21" x2="23" y1="12" y2="12"></line>
+            <line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+            <line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+          </svg>
+          <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" class="moon-icon d-none">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="https://wa.me/919665566357?text=Hi%20CACTS%2C%20I%27m%20interested%20in%20booking%20a%20free%201-to-1%20demo%20session." target="_blank" class="btn btn-accent badge-dark-text">Book Demo</a>
+      </nav>
+    </div>
+  </header>
+  <!-- Main Content -->
+  <main class="u-047f90">
+    <section class="tech-section u-1b2439">
+      <div class="u-579128">
+        404
+      </div>
+      <h1 class="section-title">404 - Page Not Found</h1>
+      <p class="u-a3e089">
+        The page you are looking for might have been removed, had its name
+        changed, or is temporarily unavailable. Let's get you back on track.
+      </p>
+      <div id="redirect-banner" class="u-ac0909">
+        <p class="u-506f2c">
+          Redirecting to updated page...
+        </p>
+        <p class="u-e50684">
+          We recently reorganized our course catalog and local training centers.
+        </p>
+        <a id="redirect-banner-link" href="#" class="btn btn-accent u-ef740c">
+          Click here if not redirected automatically &rarr;
+        </a>
+      </div>
+      <div class="u-a3d9d6">
+        <a href="index.html" class="btn btn-primary u-4439f1"><svg
+            fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="u-5de5fd" viewbox="0 0 24 24" width="16">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>Home</a>
+        <a href="https://wa.me/919665566357?text=Hi%20CACTS%2C%20I%27m%20interested%20in%20booking%20a%20free%201-to-1%20demo%20session." target="_blank" class="btn btn-secondary u-4439f1"><svg fill="none" height="16"
+            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="u-5de5fd" viewbox="0 0 24 24" width="16">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>Contact</a>
+        <a href="courses/" class="btn btn-secondary u-4439f1"><svg
+            fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="u-5de5fd" viewbox="0 0 24 24" width="16">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>Courses</a>
+        <a href="tools/free-career-guidance.html" class="btn btn-accent u-832100"><svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="u-5de5fd" viewbox="0 0 24 24" width="16">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="6"></circle>
+            <circle cx="12" cy="12" r="2"></circle>
+          </svg>Career Guidance</a>
+      </div>
+      <p class="u-4a170e">
+        Need direct help?
+        <a href="https://wa.me/919665566357?text=Hi%20CACTS,%20I%20hit%20a%20404%20error%20on%20your%20website%20and%20need%20assistance."
+          class="u-4248ee" target="_blank">Chat with a Developer</a>
+      </p>
+    </section>
+  </main>
+  <!-- Footer (Will be synchronized by sync script) -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-programs-row">
+        <h4 class="footer-col-heading">
+          Engineering Labs &amp; Programs
+        </h4>
+        <ul class="footer-programs-grid">
+          <li>
+            <a href="courses/java-fullstack/">Java Fullstack Training</a>
+          </li>
+          <li><a href="courses/full-stack/">Full Stack Web (MERN)</a></li>
+          <li><a href="courses/react-js/">React JS Development</a></li>
+          <li><a href="courses/react-native/">React Native Mobile</a></li>
+          <li><a href="courses/ai-ml/">AI &amp; Machine Learning</a></li>
+          <li><a href="courses/ai-red-teaming/">AI Red Teaming</a></li>
+          <li><a href="courses/data-science/">Data Science Analytics</a></li>
+          <li>
+            <a href="courses/data-engineering/">Data Engineering ETL</a>
+          </li>
+          <li><a href="courses/python/">Python Scripting Lab</a></li>
+          <li><a href="courses/devops/">DevOps Engineering</a></li>
+          <li><a href="courses/cloud/">Cloud Systems Architecture</a></li>
+          <li><a href="courses/power-bi/">Power BI Analytics</a></li>
+          <li>
+            <a href="courses/software-testing/">Software Testing Lab</a>
+          </li>
+          <li>
+            <a href="courses/cybersecurity/">Cybersecurity Operations</a>
+          </li>
+          <li><a href="courses/blockchain/">Blockchain Development</a></li>
+          <li>
+            <a href="courses/software-architect/">Software Architect Lab</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-title">CACTS</a>
+        <p>
+          Centre of Advanced Computer Training and Studies. Providing
+          practical, one-to-one virtual software training and internships on
+          real company projects since 2012.
+        </p>
+        <div class="footer-social footer-social-row">
+          <a aria-label="Facebook" href="https://www.facebook.com/cactspune/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/company/cacts/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect height="12" width="4" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a aria-label="Instagram" href="https://www.instagram.com/cacts_pune/" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+          </a>
+          <a aria-label="YouTube" href="https://www.youtube.com/@CACTSPune" class="social-circle-btn" target="_blank">
+            <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+              </path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Institutional Links</h4>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About CACTS</a></li>
+          <li><a href="academic-projects.html">Academic Projects</a></li>
+          <li><a href="ojt-internship.html">College OJT &amp; Internships</a></li>
+          <li><a href="jobs/index.html">Current Openings</a></li>
+          <li>
+            <a href="showcase/internship-on-live-projects.html">Live Projects Internship</a>
+          </li>
+          <li><a href="courses/index.html">1-to-1 Mentoring Model</a></li>
+          <li>
+            <a href="comparisons/cacts-vs-classroom-vs-ai.html">CACTS vs Classroom vs AI</a>
+          </li>
+          <li>
+            <a href="tools/free-career-guidance.html">Free Career Guidance</a>
+          </li>
+          <li><a href="reviews.html">Success Reviews</a></li>
+          <li><a href="faqs.html">Institutional FAQs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="locations/pune.html">Software Training Pune</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Learning Portals</h4>
+        <ul class="list-unstyled">
+          <li>
+            <a href="tools/free-skill-assessment.html">Skill Assessment</a>
+          </li>
+          <li>
+            <a href="tools/course-recommendation-quiz.html">Course Finder Quiz</a>
+          </li>
+          <li><a href="tools/career-roadmaps.html">Career Roadmaps</a></li>
+          <li>
+            <a href="showcase/student-projects.html">Student Projects</a>
+          </li>
+          <li>
+            <a href="showcase/internship-showcase.html">Internship Showcase</a>
+          </li>
+          <li>
+            <a href="showcase/project-portfolios.html">Project Portfolios</a>
+          </li>
+          <li>
+            <a href="comparisons/technology-comparisons.html">Tech Comparisons</a>
+          </li>
+          <li>
+            <a href="tools/free-learning-resources.html">Free Resources</a>
+          </li>
+          <li>
+            <a href="guides/technology-career-guides.html">Career Guides</a>
+          </li>
+          <li>
+            <a href="tools/live-code-compiler.html">Live Code &amp; Syntax Validator</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact CACTS</h4>
+        <p class="mb-2">
+          First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune,
+          Maharashtra 411023
+        </p>
+        <p class="mb-2">
+          <strong>Phone:</strong> +91 96655 66357
+        </p>
+        <p><strong>Hours:</strong> Everyday: 8:00 AM - 10:00 PM</p>
+      </div>
+    </div>
+    <!-- Trust Credentials & Accreditations -->
+    <div class="footer-bottom-bar">
+      <div class="footer-desc-text">
+        <strong>Pedagogical Standards &amp; Corporate Onboarding Alignment:</strong>
+        Our curricula and git code review models are designed in alignment
+        with ISO 29993:2017 standards for non-formal education training and
+        software engineering industry practices. *Self-declared alignment for
+        educational service quality.
+      </div>
+      <div class="footer-trust-strip">
+        <!-- ISO Compliant Badge -->
+        <div class="footer-badge-accent"
+          title="Self-declared pedagogical alignment with standard ISO 29993:2017 parameters for non-formal learning providers.">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          ISO 29993:2017 ALIGNED*
+        </div>
+        <!-- Developer Led Badge -->
+        <div class="footer-badge-primary">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <rect height="14" rx="2" ry="2" width="20" x="2" y="3"></rect>
+            <line x1="2" x2="22" y1="20" y2="20"></line>
+            <line x1="12" x2="12" y1="17" y2="20"></line>
+          </svg>
+          100% DEVELOPER LED
+        </div>
+        <!-- Reg Badge -->
+        <div class="footer-badge-warning">
+          <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" class="shrink-0" viewbox="0 0 24 24" width="14">
+            <rect height="20" rx="2" ry="2" width="16" x="4" y="2"></rect>
+            <line x1="9" x2="9" y1="22" y2="16"></line>
+            <line x1="15" x2="15" y1="22" y2="16"></line>
+            <line x1="9" x2="15" y1="16" y2="16"></line>
+            <path d="M8 6h2v2H8V6zm0 4h2v2H8v-2zm0 4h2v2H8v-2zm6-8h2v2h-2V6zm0 4h2v2h-2v-2zm0 4h2v2h-2v-2z"></path>
+          </svg>
+          ESTD. 2012 IN PUNE
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="text-left">
+        <p>
+          © <span id="footer-year">2026</span> CACTS - Centre of Advanced
+          Computer Training and Studies. All rights reserved.
+        </p>
+        <p class="footer-address">
+          First Floor, Shinde Arcade, NDA Rd, Deshmukh Nagar, Shivane, Pune,
+          Maharashtra 411023
+        </p>
+      </div>
+      <div class="btn-row">
+        <a href="sitemap.html" class="text-muted">Sitemap</a>
+            <span class="border-subtle">|</span>
+            <a href="feeds/index.html" class="text-muted">RSS Feeds</a>
+        <span class="border-subtle">|</span>
+        <a href="privacy-policy.html" class="text-muted">Privacy Policy</a>
+        <span class="border-subtle">|</span>
+        <a href="terms-conditions.html" class="text-muted">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+    <!-- Floating Contacts -->
+  <div class="floating-ctas">
+    <a aria-label="Chat on WhatsApp" class="cta-circle cta-whatsapp"
+      href="https://wa.me/919665566357?text=Hi%20CACTS,%20I'm%20interested%20in%20learning%20more%20about%20your%201-to-1%20training."
+      target="_blank">
+      <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="2.5" class="va-middle-cta" viewbox="0 0 24 24" width="24">
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+        </path>
+      </svg>
+    </a>
+    <a aria-label="Call CACTS" class="cta-circle cta-call" href="tel:+919665566357">
+      <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="2.5" class="va-middle" viewbox="0 0 24 24" width="20">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+        </path>
+      </svg>
+    </a>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
