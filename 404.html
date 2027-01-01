@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redirecting to CACTS</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" id="canonical-link" href="https://cactslearn.pages.dev/" />
+  <script>
+    (function () {
+      var targetOrigin = "https://cactslearn.pages.dev";
+      var redirectMap = {"software-training-institute-pune.html": "locations/pune.html", "software-training-institute-shivane.html": "locations/pune.html", "software-training-institute-karvenagar.html": "locations/karvenagar.html", "software-training-institute-kothrud.html": "locations/kothrud.html", "software-training-institute-sinhagad-road.html": "locations/sinhagad-road.html", "software-training-institute-warje.html": "locations/warje.html", "software-training-institute-hadapsar.html": "locations/hadapsar.html", "software-training-institute-hinjewadi.html": "locations/hinjewadi-phase-1.html", "software-training-institute-baner.html": "locations/baner.html", "software-training-institute-wakad.html": "locations/wakad.html", "software-training-institute-viman-nagar.html": "locations/viman-nagar.html", "software-training-institute-aundh.html": "locations/aundh.html", "react-js-training.html": "courses/react-js/", "software-testing-training.html": "courses/software-testing/", "data-science-training.html": "courses/data-science/", "react-native-training.html": "courses/react-native/", "python-training.html": "courses/python/", "python-programming-training.html": "courses/python/", "power-bi-training.html": "courses/power-bi/", "ai-ml-training.html": "courses/ai-ml/", "ai-machine-learning-training.html": "courses/ai-ml/", "devops-training.html": "courses/devops/", "software-architect-training.html": "courses/software-architect/", "cloud-training.html": "courses/cloud/", "cloud-computing-training.html": "courses/cloud/", "data-engineering-training.html": "courses/data-engineering/", "cybersecurity-training.html": "courses/cybersecurity/", "blockchain-training.html": "courses/blockchain/", "full-stack-training.html": "courses/full-stack/", "java-fullstack-training.html": "courses/java-fullstack/", "one-to-one-software-training.html": "courses/index.html", "python-programming-roadmap.html": "courses/python/roadmap.html", "python-roadmap.html": "courses/python/roadmap.html", "data-engineering-roadmap.html": "courses/data-engineering/roadmap.html", "ai-ml-roadmap.html": "courses/ai-ml/roadmap.html", "ai-machine-learning-roadmap.html": "courses/ai-ml/roadmap.html", "data-science-roadmap.html": "courses/data-science/roadmap.html", "devops-roadmap.html": "courses/devops/roadmap.html", "cloud-roadmap.html": "courses/cloud/roadmap.html", "cloud-computing-roadmap.html": "courses/cloud/roadmap.html", "software-testing-roadmap.html": "courses/software-testing/roadmap.html", "power-bi-roadmap.html": "courses/power-bi/roadmap.html", "cybersecurity-roadmap.html": "courses/cybersecurity/roadmap.html", "course-recommendation-quiz.html": "tools/course-recommendation-quiz.html", "course-readiness-check.html": "tools/course-readiness-check.html", "career-roadmaps.html": "tools/career-roadmaps.html", "pune-it-salary-calculator.html": "tools/pune-it-salary-calculator.html", "pune-it-salary-report.html": "tools/pune-it-salary-report.html", "free-career-guidance.html": "tools/free-career-guidance.html", "free-skill-assessment.html": "tools/free-skill-assessment.html", "free-learning-resources.html": "tools/free-learning-resources.html", "live-code-compiler.html": "tools/live-code-compiler.html", "internship-showcase.html": "showcase/internship-showcase.html", "project-portfolios.html": "showcase/project-portfolios.html", "student-projects.html": "showcase/student-projects.html", "software-development-internship.html": "showcase/internship-on-live-projects.html", "live-project-internship.html": "showcase/internship-on-live-projects.html", "cacts-vs-classroom-vs-ai.html": "comparisons/cacts-vs-classroom-vs-ai.html", "technology-comparisons.html": "comparisons/technology-comparisons.html", "technology-career-guides.html": "guides/technology-career-guides.html", "careers.html": "jobs/index.html"};
+      var cleanPath = (window.location.pathname || "/").replace(/^\/+/, "");
+      var fileName = cleanPath.split("/").pop() || "";
+      var resolvedPath = "";
+
+      if (cleanPath && Object.prototype.hasOwnProperty.call(redirectMap, cleanPath)) {
+        resolvedPath = redirectMap[cleanPath];
+      } else if (fileName && Object.prototype.hasOwnProperty.call(redirectMap, fileName)) {
+        resolvedPath = redirectMap[fileName];
+      } else if (/^software-training-institute-.*\.html$/i.test(fileName)) {
+        resolvedPath = "locations/" + fileName.replace(/^software-training-institute-/i, "");
+      } else if (/-training\.html$/i.test(fileName)) {
+        resolvedPath = "courses/" + fileName.replace(/-training\.html$/i, "") + "/";
+      } else if (/-roadmap\.html$/i.test(fileName)) {
+        resolvedPath = "guides/" + fileName;
+      } else {
+        resolvedPath = cleanPath;
+      }
+
+      var canonicalUrl = targetOrigin + "/" + resolvedPath.replace(/^\/+/, "");
+      var targetUrl = canonicalUrl + window.location.search + window.location.hash;
+      var canonicalEl = document.getElementById("canonical-link");
+      if (canonicalEl) canonicalEl.setAttribute("href", canonicalUrl);
+      window.__cactsTargetUrl = targetUrl;
+      window.location.replace(targetUrl);
+    })();
+  </script>
+</head>
+<body>
+  <p>This page has moved to <a id="fallback-link" href="https://cactslearn.pages.dev/">https://cactslearn.pages.dev/</a>.</p>
+  <script>
+    if (window.__cactsTargetUrl) {
+      var el = document.getElementById("fallback-link");
+      if (el) {
+        el.href = window.__cactsTargetUrl;
+        el.textContent = window.__cactsTargetUrl;
+      }
+    }
+  </script>
+</body>
+</html>
